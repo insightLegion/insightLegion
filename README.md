@@ -65,8 +65,3 @@ I write the scrapers, keep them polite, and turn what they collect into tables y
 - Freelance tech and marketing ops for **RockZ DZNS** since 2022: lead-generation pipelines with Apollo and scrapers.
 - First website at 14: [NarutoWeb](https://github.com/insightLegion/NarutoWeb) (Sep 2021).
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=insightLegion&show_icons=true&hide_border=true&bg_color=050505&title_color=eaeaea&text_color=888888&icon_color=eaeaea&include_all_commits=true&count_private=true" height="160" alt="GitHub stats" />
-
-</div>
