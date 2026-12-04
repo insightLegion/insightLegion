@@ -1,47 +1,72 @@
 <div align="center">
 
-# Trideep Sasmal — aka insightLegion
+# Trideep Sasmal · insightLegion
 
-**BS Data Science @ IIT Madras (2025–2029) & B.Tech IT @ MAKAUT (2025–2029)**  
-Civic-Tech Co-Founder · AI Automation & Workflows · Systems & DevOps  
-GNU/Linux (Ubuntu/Kali) · Open Source Advocate · Tech Community Organizer
+<a href="https://portfolio.insightlegion.dpdns.org"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2600&pause=900&color=EAEAEA&background=05050500&center=true&vCenter=true&width=620&lines=Government+web+pages+%E2%86%92+searchable+data;Scrapers%2C+pipelines%2C+civic-tech;Co-founder+%40+Darshi+%C2%B7+contributor+%40+s1d+labs" alt="Government web pages into searchable data" /></a>
 
-[![Portfolio](https://img.shields.io/badge/</>-portfolio.insightlegion.dpdns.org-00FF41?style=flat-square)](https://portfolio.insightlegion.dpdns.org)
-[![Email](https://img.shields.io/badge/Email-trideepsasmal10%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:trideepsasmal10@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Trideep_Sasmal-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/trideep-sasmal/)
-[![X/Twitter](https://img.shields.io/badge/X-insightLegion-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/insightLegion)
-[![GitHub](https://img.shields.io/badge/GitHub-insightLegion-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/insightLegion)
+**BS Data Science @ IIT Madras** · **B.Tech IT @ MAKAUT** · Kolkata
 
-<div align="center">
-
-![Status][status-badge]
-![OS](https://img.shields.io/badge/OS-Ubuntu_%2F_Kali-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Focus](https://img.shields.io/badge/Focus-AI_Automation_%26_DevOps-00FF41?style=flat-square&logo=linux&logoColor=white)
-![Venture](https://img.shields.io/badge/Venture-Co--Founder_@_Darshi.com-5865F2?style=flat-square)
-![Community](https://img.shields.io/badge/Community-GDGoC_Ambassador-4285F4?style=flat-square&logo=google&logoColor=white)
+[![Portfolio](https://img.shields.io/badge/portfolio-insightlegion.dpdns.org-050505?style=flat-square&labelColor=eaeaea)](https://portfolio.insightlegion.dpdns.org)
+[![CV](https://img.shields.io/badge/CV-one_page-050505?style=flat-square&labelColor=eaeaea)](./CV.md)
+[![Email](https://img.shields.io/badge/email-trideepsasmal10%40gmail.com-050505?style=flat-square&labelColor=eaeaea&logo=gmail&logoColor=050505)](mailto:trideepsasmal10@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-trideep--sasmal-050505?style=flat-square&labelColor=eaeaea&logo=linkedin&logoColor=050505)](https://www.linkedin.com/in/trideep-sasmal/)
+[![X](https://img.shields.io/badge/X-insightLegion-050505?style=flat-square&labelColor=eaeaea&logo=x&logoColor=050505)](https://x.com/insightLegion)
 
 </div>
 
+```text
+┌─ notice inviting tender ──────────────┐            {
+│ Tender ID      2026_MSC_000417_1      │              "tender_id": "2026_MSC_000417_1",
+│ Organisation   State Medical Services │   scrape     "org": "state-medical-services-corp",
+│ Estimated cost ₹ 1,84,50,000          │  ───────▶    "value_inr": 18450000,
+│ Bids received  Four (4)               │              "bids": 4,
+│ Stage          Award of contract      │              "stage": "aoc"
+└───────────────────────────────────────┘            }
+```
 
+I read government websites so other people don't have to. Tenders, contracts, hospitals, schools, land:
+I write the scrapers, keep them polite, and turn what they collect into tables you can query.
+
+## Now
+
+- **Co-founder, [Darshi](https://github.com/darshi-app)** (Dec 2025 – now). Civic-tech platform: citizens report municipal issues with geotagged photos, municipalities get live dashboards. I lead the government-data side: tenders and notices from S3WaaS sites.
+- **Contributor, [s1d labs](https://github.com/s1d-labs)** (Sep 2026 – now). **106 merged pull requests** to the scrape pool; top contributor on five scraper families: `dda`, `contractor-registration`, `medical-procurement`, `cisce-scraper`, `ppp-india`.
+- **Google Student Ambassador, GDGoC** (2026). Hackathons and workshops on campus.
+
+## Selected work
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [medical-procurement](https://github.com/s1d-labs/medical-procurement) | Tenders of four state medical corporations (WBMSC, TNMSC, KMSCL, MPPHSCL) and who won them; hospitals matched to the national facility registry; SQL views flag debarment, bid rotation, narrow specs | Python, PostgreSQL |
+| [dda](https://github.com/s1d-labs/dda) | The whole Delhi Development Authority site: housing schemes, land disposal, land pooling, notices | Python |
+| [cisce-scraper](https://github.com/s1d-labs/cisce-scraper) | CISCE school directory with Wayback history back to 2015, linked to UDISE+ and CBSE | Python, Playwright |
+| [india-renewable-power-research](https://insightlegion.github.io/india-renewable-power-research) | Why Indian power costs ₹0 at noon: 45 datasets, 470 sources (CEA, Grid-India, IEX) | Python, pandas |
+| [tnmsc-scraper](https://github.com/insightLegion/tnmsc-scraper) | TNMSC blacklists, rate contracts and awards into SQLite and CSV, with tests | Python |
+| [local-scrape-kit](https://github.com/insightLegion/local-scrape-kit) | Human-in-the-loop browser scripts for sites that block bots, with rate caps and hard stops | JavaScript |
+| [indian-place-spellings](https://github.com/insightLegion/indian-place-spellings) | Burdwan = Bardhaman, SSH = super speciality hospital: makes two sources match | Python |
+| [os-sem3](https://insightlegion.github.io/os-sem3) | Operating Systems course site: 295 slides, 118 assignment questions | HTML, CSS |
 
 ## Stack
 
 <div align="center">
 
-[![Languages & Tools](https://skillicons.dev/icons?i=python,mysql,c,cpp,html,css,bash,linux,docker,git&theme=dark&perline=5)](https://skillicons.dev)
-
-[![Editors](https://skillicons.dev/icons?i=vscode,neovim&theme=dark&perline=2)](https://skillicons.dev)
-
-![Sequelize](https://img.shields.io/badge/Sequelize_ORM-52B0E7?style=flat-square&logo=sequelize&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup4-00FF41?style=flat-square&logo=python&logoColor=black)
-![Katana](https://img.shields.io/badge/Katana_Scraper-FF5722?style=flat-square&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare_Tunnels-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![VPS](https://img.shields.io/badge/VPS_Hosting-0078D4?style=flat-square&logoColor=white)
-![DNS](https://img.shields.io/badge/DNS_Management-0052CC?style=flat-square&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP_3-88CE02?style=flat-square&logo=greensock&logoColor=white)
-![React](https://img.shields.io/badge/React_18-61DAFB?style=flat-square&logo=react&logoColor=black)
+[![Stack](https://skillicons.dev/icons?i=python,postgres,mysql,sqlite,bash,linux,ubuntu,docker,git,githubactions,cloudflare,react,vite,html,css,c,cpp&theme=dark&perline=9)](https://skillicons.dev)
 
 </div>
 
+- **Collect:** requests, BeautifulSoup, Playwright, Katana, browser-console scripts
+- **Store and query:** PostgreSQL, MySQL, SQLite, SQL views, pandas
+- **Run:** Ubuntu and Kali, Docker, VPS, DNS, Cloudflare Tunnels, GitHub Actions
+- **Automate:** LLM pipelines with the OpenAI and Claude APIs
+
+## Elsewhere
+
+- Hackathon team at **AIORI-3** (Oct 2026): authenticated, gateway-assisted DNSSEC for IoT clients.
+- Freelance tech and marketing ops for **RockZ DZNS** since 2022: lead-generation pipelines with Apollo and scrapers.
+- First website at 14: [NarutoWeb](https://github.com/insightLegion/NarutoWeb) (Sep 2021).
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=insightLegion&show_icons=true&hide_border=true&bg_color=050505&title_color=eaeaea&text_color=888888&icon_color=eaeaea&include_all_commits=true&count_private=true" height="160" alt="GitHub stats" />
+
+</div>

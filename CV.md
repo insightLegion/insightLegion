@@ -1,0 +1,47 @@
+# Trideep Sasmal
+
+Kolkata, India · [trideepsasmal10@gmail.com](mailto:trideepsasmal10@gmail.com) · [github.com/insightLegion](https://github.com/insightLegion) · [linkedin.com/in/trideep-sasmal](https://www.linkedin.com/in/trideep-sasmal/) · [portfolio](https://portfolio.insightlegion.dpdns.org)
+
+Data student who builds scrapers and data pipelines for Indian public records: tenders, procurement, schools, hospitals and land.
+
+## Education
+
+**IIT Madras**: BS in Data Science and Applications, 2025 – 2029 (expected). CGPA 7.5.
+Statistics, Python, data structures and algorithms, SQL, data analysis.
+
+**MAKAUT, Kalyani**: B.Tech in Information Technology, 2025 – 2029 (expected). CGPA 8.0.
+C, C++, web development, networking.
+
+## Experience
+
+**Co-founder, Darshi** · Dec 2025 – present · remote
+- Civic-tech platform: citizens report municipal issues with geotagged photos; municipalities get live dashboards.
+- Lead the government-data feed: tenders, contracts and notices from S3WaaS sites into a business dashboard (Python, BeautifulSoup, Katana, OpenAI, MySQL).
+
+**Contributor, s1d labs** · Sep 2026 – present · remote
+- 106 merged pull requests to the scrape pool, a shared system that collects Indian public records.
+- Top contributor on five scraper families: dda, contractor-registration, medical-procurement, cisce-scraper, ppp-india.
+- medical-procurement: tenders of four state medical corporations, hospital-to-registry matching, SQL views that flag debarment, bid rotation and narrow specifications.
+
+**Developer, AG Agencies** · Summer 2026 · Kolkata
+- Moved offline dispatch, vendor and inventory work to digital tools.
+- Ran domains, DNS, hosting and business email.
+
+**Technical and marketing operations (freelance), RockZ DZNS** · Jul 2022 – present · Kolkata
+- Built lead-generation pipelines with Apollo and scrapers; managed communities, moderators and content calendars.
+
+## Projects
+
+- **india-renewable-power-research**: why Indian power prices fall to zero at noon; 45 datasets and 470 sources (CEA, Grid-India, IEX).
+- **tnmsc-scraper**, **local-scrape-kit**, **indian-place-spellings**: open-source scraping and data-matching tools.
+- **os-sem3**: Operating Systems course site with 295 slides and 118 assignment questions.
+- **BetterRoads** (BonBern): contributed to motion-data collection concepts for road-condition detection (accelerometer, gyroscope, GPS).
+
+## Community
+
+- Google Student Ambassador, GDGoC (2026): hackathons and workshops.
+- AIORI-3 hackathon team (Oct 2026): authenticated, gateway-assisted DNSSEC for IoT clients.
+
+## Skills
+
+Python, SQL (PostgreSQL, MySQL, SQLite), Bash, C, C++, HTML, CSS, React · web scraping (requests, BeautifulSoup, Playwright) · Linux, Docker, VPS, DNS, Cloudflare Tunnels, GitHub Actions · LLM automation (OpenAI, Claude APIs)
