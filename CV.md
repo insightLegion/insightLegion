@@ -6,11 +6,11 @@ Data student who builds scrapers and data pipelines for Indian public records: t
 
 ## Education
 
-**IIT Madras**: BS in Data Science and Applications, 2025 – 2029 (expected). CGPA 7.5.
-Statistics, Python, data structures and algorithms, SQL, data analysis.
+**IIT Madras**: BS in Data Science and Applications, 2025 – Sep 2029 (expected). CGPA 7.5.
+Statistics, Python, data structures and algorithms, SQL, data analysis. Own study: Linux, AI automation, fine-tuning ML models.
 
-**MAKAUT, Kalyani**: B.Tech in Information Technology, 2025 – 2029 (expected). CGPA 8.0.
-C, C++, web development, networking.
+**MAKAUT, Kalyani**: B.Tech in Information Technology, 2025 – Dec 2029 (expected). CGPA 8.0.
+C, C++, web development, networking. Own study: ESP32, Docker, VPS hosting, DNS.
 
 ## Experience
 
@@ -44,4 +44,6 @@ C, C++, web development, networking.
 
 ## Skills
 
-Python, SQL (PostgreSQL, MySQL, SQLite), Bash, C, C++, HTML, CSS, React · web scraping (requests, BeautifulSoup, Playwright) · Linux, Docker, VPS, DNS, Cloudflare Tunnels, GitHub Actions · LLM automation (OpenAI, Claude APIs)
+Python, SQL (PostgreSQL, MySQL, SQLite), Bash, C, C++, HTML, CSS, React, ESP32 · web scraping (requests, BeautifulSoup, Playwright) · Linux, Docker, VPS, DNS, Cloudflare Tunnels, GitHub Actions · LLM automation (OpenAI, Claude APIs)
+
+Interests: Formula 1, travel, research, business ideas.
