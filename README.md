@@ -1,14 +1,9 @@
-<a href="https://trideep.vercel.app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2600&pause=1100&color=EAEAEA&vCenter=true&width=640&height=40&lines=i+turn+government+websites+into+data.;fine-tuned+a+bengali+OCR+model+for+voter+rolls.;i+follow+tenders+until+the+pattern+shows.">
-    <img alt="i turn government websites into data." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2600&pause=1100&color=111111&vCenter=true&width=640&height=40&lines=i+turn+government+websites+into+data.;fine-tuned+a+bengali+OCR+model+for+voter+rolls.;i+follow+tenders+until+the+pattern+shows.">
-  </picture>
-</a>
+<a href="https://trideep.vercel.app"><img src="./assets/terminal.gif" width="640" alt="a terminal: i turn government websites into data. a tender notice is scraped into JSON, row by row. fine-tuned a bengali OCR model for voter rolls. i follow tenders until the pattern shows."></a>
 
 i read government websites so other people don't have to. tenders, voter rolls, hospitals, schools:
 i write the scrapers, keep them polite, and turn what they collect into tables you can query.
 
-**[trideep.vercel.app](https://trideep.vercel.app)** · [cv](./CV.md) · [email](mailto:trideepsasmal10@gmail.com)
+**[trideep.vercel.app](https://trideep.vercel.app)** · [cv](./CV.md) · [linkedin](https://www.linkedin.com/in/trideep-sasmal/) · [x](https://x.com/insightLegion) · [email](mailto:trideepsasmal10@gmail.com)
 
 ### best work
 
@@ -30,8 +25,3 @@ more: [dda](https://github.com/s1d-labs/dda) · [cisce-scraper](https://github.c
 - data science at IIT Madras, information technology at MAKAUT.
 
 [![stack](https://skillicons.dev/icons?i=python,postgres,sqlite,bash,linux,docker,git,githubactions,cloudflare,react&theme=dark)](https://skillicons.dev)
-
-<a href="https://www.linkedin.com/in/trideep-sasmal/"><img src="https://skillicons.dev/icons?i=linkedin" width="36" alt="linkedin"></a>&nbsp;
-<a href="https://x.com/insightLegion"><img src="https://skillicons.dev/icons?i=twitter" width="36" alt="x"></a>&nbsp;
-<a href="mailto:trideepsasmal10@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="36" alt="email"></a>&nbsp;
-<a href="https://trideep.vercel.app"><img src="https://skillicons.dev/icons?i=vercel" width="36" alt="trideep.vercel.app"></a>
