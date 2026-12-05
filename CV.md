@@ -1,6 +1,6 @@
 # Trideep Sasmal
 
-Kolkata, India · [trideepsasmal10@gmail.com](mailto:trideepsasmal10@gmail.com) · [github.com/insightLegion](https://github.com/insightLegion) · [linkedin.com/in/trideep-sasmal](https://www.linkedin.com/in/trideep-sasmal/) · [portfolio](https://portfolio.insightlegion.dpdns.org)
+Kolkata, India · [trideepsasmal10@gmail.com](mailto:trideepsasmal10@gmail.com) · [github.com/insightLegion](https://github.com/insightLegion) · [linkedin.com/in/trideep-sasmal](https://www.linkedin.com/in/trideep-sasmal/) · [trideep.vercel.app](https://trideep.vercel.app)
 
 Data student who builds scrapers and data pipelines for Indian public records: tenders, procurement, schools, hospitals and land.
 
@@ -19,6 +19,8 @@ C, C++, web development, networking. Own study: ESP32, Docker, VPS hosting, DNS.
 - Lead the government-data feed: tenders, contracts and notices from S3WaaS sites into a business dashboard (Python, BeautifulSoup, Katana, OpenAI, MySQL).
 
 **Contributor, s1d labs** · Sep 2026 – present · remote
+- Bengali OCR for West Bengal voter rolls (ECI project, Dec 2026): fine-tuned the CRNN-CTC line reader on CPU from 2.55 lakh training lines. Held-out line accuracy rose from 97.3% to 99.5%; records flagged for review fell from 84% to 14%. Used in the published rolls.
+- CBSE On-Screen Marking contract (2026 investigation): traced the three CPPP tender calls behind the contract and how their terms changed.
 - 106 merged pull requests to the scrape pool, a shared system that collects Indian public records.
 - Top contributor on five scraper families: dda, contractor-registration, medical-procurement, cisce-scraper, ppp-india.
 - medical-procurement: tenders of four state medical corporations, hospital-to-registry matching, SQL views that flag debarment, bid rotation and narrow specifications.
@@ -39,11 +41,12 @@ C, C++, web development, networking. Own study: ESP32, Docker, VPS hosting, DNS.
 
 ## Community
 
-- Google Student Ambassador, GDGoC (2026): hackathons and workshops.
-- AIORI-3 hackathon team (Oct 2026): authenticated, gateway-assisted DNSSEC for IoT clients.
+- Google Student Ambassador, GDGoC (2026): developer workshops and study groups on campus.
 
 ## Skills
 
 Python, SQL (PostgreSQL, MySQL, SQLite), Bash, C, C++, HTML, CSS, React, ESP32 · web scraping (requests, BeautifulSoup, Playwright) · Linux, Docker, VPS, DNS, Cloudflare Tunnels, GitHub Actions · LLM automation (OpenAI, Claude APIs)
 
-Interests: Formula 1, travel, research, business ideas.
+Methods: statistics (hypothesis tests, regression, time series), record linkage, model fine-tuning and OCR evaluation (CER/WER), first-principles and design thinking, user interviews, unit economics and market sizing, growth marketing (funnels, outbound, content).
+
+Interests: papers on AI and security, How I Met Your Mother, Mr. Robot, Naruto Shippuden, Tamil cinema, travel.
