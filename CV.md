@@ -49,4 +49,4 @@ Python, SQL (PostgreSQL, MySQL, SQLite), Bash, C, C++, HTML, CSS, React, ESP32 Â
 
 Methods: statistics (hypothesis tests, regression, time series), record linkage, model fine-tuning and OCR evaluation (CER/WER), first-principles and design thinking, user interviews, unit economics and market sizing, growth marketing (funnels, outbound, content).
 
-Interests: papers on AI and security, How I Met Your Mother, Mr. Robot, Naruto Shippuden, Tamil cinema, travel.
+Interests: papers on AI and security, How I Met Your Mother, Mr. Robot, Naruto Shippuden, Telugu and Tamil cinema, travel.

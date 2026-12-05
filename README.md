@@ -30,3 +30,8 @@ more: [dda](https://github.com/s1d-labs/dda) · [cisce-scraper](https://github.c
 - data science at IIT Madras, information technology at MAKAUT.
 
 [![stack](https://skillicons.dev/icons?i=python,postgres,sqlite,bash,linux,docker,git,githubactions,cloudflare,react&theme=dark)](https://skillicons.dev)
+
+<a href="https://www.linkedin.com/in/trideep-sasmal/"><img src="https://skillicons.dev/icons?i=linkedin" width="36" alt="linkedin"></a>&nbsp;
+<a href="https://x.com/insightLegion"><img src="https://skillicons.dev/icons?i=twitter" width="36" alt="x"></a>&nbsp;
+<a href="mailto:trideepsasmal10@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="36" alt="email"></a>&nbsp;
+<a href="https://trideep.vercel.app"><img src="https://skillicons.dev/icons?i=vercel" width="36" alt="trideep.vercel.app"></a>
